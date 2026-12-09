@@ -1,0 +1,242 @@
+{
+    "sidebarMenu": [
+      {
+        "title": "Dashboard",
+        "icon": "dashboard",
+         "route": "/dashboard/close-all-menus",
+        "description": "Central hub for managers with visuals of business performance"
+      },
+      {
+        "title": "Sales & Billing",
+        "icon": "point_of_sale",
+        "route": "/sales",
+        "description": "Core POS transaction handling with multiple payment options",
+        "children": [
+          {
+            "title": "POS Billing",
+            "route": "/sales/pos"
+          },
+          {
+            "title": "Sales Invoice",
+            "route": "/sales/invoice"
+          },
+          {
+            "title": "Sales Return",
+            "route": "/sales/return"
+          }
+        ]
+      },
+      {
+        "title": "Inventory Management",
+        "icon": "inventory",
+        "route": "/inventory",
+        "description": "Keeps product levels updated and tracks stock",
+        "children": [
+          {
+            "title": "Products",
+            "route": "/inventory/products"
+          },
+          {
+            "title": "Categories",
+            "route": "/inventory/categories"
+          },
+          {
+            "title": "Stock Adjustment",
+            "route": "/inventory/adjustment"
+          },
+          {
+            "title": "Stock Transfer",
+            "route": "/inventory/transfer"
+          },
+          {
+            "title": "Warehouses",
+            "route": "/inventory/warehouses"
+          },
+          {
+            "title": "Reporting",
+            "children": [
+              {
+                "title": "Stock Report",
+                "route": "/inventory/reports/stock"
+              },
+              {
+                "title": "Low Stock Report",
+                "route": "/inventory/reports/low-stock"
+              },
+              {
+                "title": "Stock Adjustment",
+                "route": "/inventory/reports/adjustments"
+              },
+              {
+                "title": "Stock Transfer",
+                "route": "/inventory/reports/transfers"
+              },
+              {
+                "title": "Inventory Valuation",
+                "route": "/inventory/reports/valuation"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Accounts & Finance",
+        "icon": "account_balance",
+        "route": "/accounts",
+        "description": "Built-in financial reporting and accounting capabilities",
+        "children": [
+          {
+            "title": "Account Setup",
+            "children": [
+              {
+                "title": "Account Groups",
+                "route": "/accounts/groups"
+              },
+              {
+                "title": "Account Categories",
+                "route": "/accounts/categories"
+              },
+              {
+                "title": "Accounts",
+                "route": "/accounts/list"
+              },
+              {
+                "title": "Chart of Accounts",
+                "route": "/accounts/chart-of-accounts"
+              }
+            ]
+          },
+          {
+            "title": "Transactions",
+            "children": [
+              {
+                "title": "Receipt Voucher",
+                "route": "/accounts/transactions/receiving"
+              },
+              {
+                "title": "Payment Voucher",
+                "route": "/accounts/transactions/payment"
+              },
+              {
+                "title": "Journal Voucher (JV)",
+                "route": "/accounts/transactions/jv"
+              },
+              {
+                "title": "Adjustments",
+                "route": "/accounts/transactions/adjustments"
+              }
+            ]
+          },
+          {
+            "title": "Financial Reports",
+            "children": [
+              {
+                "title": "Trial Balance",
+                "route": "/accounts/reports/trial-balance"
+              },
+              {
+                "title": "General Ledger",
+                "route": "/accounts/reports/ledger"
+              },
+              {
+                "title": "Profit & Loss",
+                "route": "/accounts/reports/profit-loss"
+              },
+              {
+                "title": "Balance Sheet",
+                "route": "/accounts/reports/balance-sheet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "CRM",
+        "icon": "groups",
+        "route": "/crm",
+        "description": "Customer tracking, loyalty, and engagement features",
+        "children": [
+          {
+            "title": "Customers",
+            "route": "/crm/customers"
+          },
+          {
+            "title": "Customer Groups",
+            "route": "/crm/groups"
+          },
+          {
+            "title": "Loyalty Program",
+            "route": "/crm/loyalty"
+          },
+          {
+            "title": "Customer Ledger",
+            "route": "/crm/ledger"
+          }
+        ]
+      },
+      {
+        "title": "Users & Access Control",
+        "icon": "people",
+        "route": "/users",
+        "description": "Admin defines who can do what in the system",
+        "children": [
+          {
+            "title": "Users",
+            "route": "/users/list"
+          },
+          {
+            "title": "Roles",
+            "route": "/users/roles"
+          },
+          {
+            "title": "Permissions",
+            "route": "/users/permissions"
+          },
+          {
+            "title": "Activity Logs",
+            "route": "/users/logs"
+          }
+        ]
+      },
+      {
+        "title": "Settings",
+        "icon": "settings",
+        "route": "/settings",
+        "children": [
+          {
+            "title": "Company Profile",
+            "route": "/settings/company"
+          },
+          {
+            "title": "Taxes",
+            "route": "/settings/taxes"
+          },
+          {
+            "title": "Payment Methods",
+            "route": "/settings/payments"
+          },
+          {
+            "title": "System Controls",
+            "route": "/settings/system-controls"
+          },
+          {
+            "title": "Backup & Restore",
+            "route": "/settings/backup"
+          },
+          {
+            "title": "How it works",
+            "route": "/settings/how-it-works"
+          },
+          {
+            "title": "Truncate the System",
+            "route": "/settings/truncate"
+          },
+          {
+            "title": "Admin Area",
+            "route": "/settings/admin-area"
+          }
+        ]
+      }
+    ]
+  }
+  

@@ -1,0 +1,19 @@
+{
+  "id": "cmp_1768722786764",
+  "name": "WebixPOS Solutions Pvt Ltd",
+  "email": "info@webixpos.com",
+  "phone": "+92-300-9876543",
+  "address": "Office #12, Business Center, Main Boulevard",
+  "city": "Islamabad",
+  "state": "Islamabad Capital Territory",
+  "zipCode": "44000",
+  "country": "Pakistan",
+  "website": "https://www.webixpos.com",
+  "taxId": "NTN-8457392",
+  "registrationNumber": "SECP-REG-2026-1189",
+  "logoPath": "storage/company/logo_1768807874623.png",
+  "imagePath": "storage/company/office_1768722786764.jpg",
+  "description": "Retail & Enterprise Point of Sale, Inventory, and Accounting Solution",
+  "createdAt": "2026-01-19T15:42:10.214Z",
+  "updatedAt": "2026-01-19T15:42:10.214Z"
+}

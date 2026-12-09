@@ -1,0 +1,74 @@
+[
+    {
+        "id": "cat_appetizers",
+        "name": "Appetizers",
+        "description": "Starters and appetizers",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_main_course",
+        "name": "Main Course",
+        "description": "Main dishes and entrees",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_desserts",
+        "name": "Desserts",
+        "description": "Sweet treats and desserts",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_beverages",
+        "name": "Beverages",
+        "description": "Drinks and beverages",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_salads",
+        "name": "Salads",
+        "description": "Fresh salads",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_soups",
+        "name": "Soups",
+        "description": "Hot and cold soups",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_pizza",
+        "name": "Pizza",
+        "description": "Pizza varieties",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_pasta",
+        "name": "Pasta",
+        "description": "Pasta dishes",
+        "parentId": null,
+        "isActive": true,
+        "createdAt": "2026-01-19T10:00:00.000",
+        "updatedAt": null
+    }
+]

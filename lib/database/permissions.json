@@ -1,0 +1,74 @@
+[
+    {
+        "id": "perm_dashboard",
+        "name": "View Dashboard",
+        "route": "/dashboard",
+        "description": "Access to dashboard",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.129677",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_sales_pos",
+        "name": "POS Billing",
+        "route": "/sales/pos",
+        "description": "Access to POS billing",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_sales_invoice",
+        "name": "Sales Invoice",
+        "route": "/sales/invoice",
+        "description": "Access to sales invoice",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_users",
+        "name": "Manage Users",
+        "route": "/users/list",
+        "description": "Access to user management",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_roles",
+        "name": "Manage Roles",
+        "route": "/users/roles",
+        "description": "Access to role management",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_permissions",
+        "name": "Manage Permissions",
+        "route": "/users/permissions",
+        "description": "Access to permission management",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_inventory",
+        "name": "Manage Inventory",
+        "route": "/inventory/products",
+        "description": "Access to inventory",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    },
+    {
+        "id": "perm_accounts",
+        "name": "Manage Accounts",
+        "route": "/accounts/list",
+        "description": "Access to accounts",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": null
+    }
+]

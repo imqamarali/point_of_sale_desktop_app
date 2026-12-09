@@ -1,0 +1,24 @@
+[
+    {
+        "id": "cat_current_assets",
+        "name": "Current Assets",
+        "code": "1001",
+        "groupId": "grp_assets",
+        "description": "Assets that can be converted to cash within one year",
+        "displayOrder": 1,
+        "isActive": true,
+        "createdAt": "2025-01-01T00:00:00.000",
+        "updatedAt": null
+    },
+    {
+        "id": "cat_sales_income",
+        "name": "Sales Income",
+        "code": "2001",
+        "groupId": "grp_income",
+        "description": "Revenue from sales",
+        "displayOrder": 1,
+        "isActive": true,
+        "createdAt": "2025-01-01T00:00:00.000",
+        "updatedAt": null
+    }
+]

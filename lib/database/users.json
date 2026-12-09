@@ -1,0 +1,26 @@
+[
+    {
+        "id": "user_admin",
+        "username": "admin",
+        "email": "admin@example.com",
+        "password": "admin123",
+        "fullName": "System Administrator",
+        "phone": null,
+        "roleId": "role_admin",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:14:19.130746",
+        "updatedAt": "2026-01-14T13:40:40.688108"
+    },
+    {
+        "id": "user_1768331718503",
+        "username": "cashier",
+        "email": "cashier@example.com",
+        "password": "cashier123",
+        "fullName": "Demo Cashier",
+        "phone": null,
+        "roleId": "role_1768331659121",
+        "isActive": true,
+        "createdAt": "2026-01-14T00:15:18.503747",
+        "updatedAt": "2026-01-15T10:07:46.728096"
+    }
+]

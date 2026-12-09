@@ -1,0 +1,1 @@
+[{"id":"tax_1768650805147","name":"Sales Tax","rate":10.0,"type":"Percentage","status":"Active","description":"Standard sales tax","createdAt":"2026-01-17T16:53:25.147274","updatedAt":null},{"id":"tax_1768650805149","name":"VAT","rate":15.0,"type":"Percentage","status":"Active","description":"Value Added Tax","createdAt":"2026-01-17T16:53:25.148271","updatedAt":null}]

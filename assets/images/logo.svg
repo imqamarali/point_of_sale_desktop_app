@@ -1,0 +1,33 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoTextGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#334155;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- POS Text with stylish font - Dark color for light theme -->
+  <text 
+    x="100" 
+    y="120" 
+    font-family="Arial, 'Segoe UI', sans-serif" 
+    font-size="72" 
+    font-weight="bold" 
+    letter-spacing="-3"
+    fill="url(#logoTextGradient)" 
+    text-anchor="middle">
+    POS
+  </text>
+  
+  <!-- Decorative accent line -->
+  <line x1="50" y1="135" x2="150" y2="135" 
+        stroke="url(#logoTextGradient)" 
+        stroke-width="2.5" 
+        stroke-linecap="round" 
+        opacity="0.6"/>
+  
+  <!-- Small decorative dots -->
+  <circle cx="65" cy="155" r="3" fill="url(#logoTextGradient)" opacity="0.8"/>
+  <circle cx="100" cy="155" r="4" fill="url(#logoTextGradient)" opacity="0.9"/>
+  <circle cx="135" cy="155" r="3" fill="url(#logoTextGradient)" opacity="0.8"/>
+</svg>
